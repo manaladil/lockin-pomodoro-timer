@@ -40,4 +40,4 @@ For a detailed explanation of the AI-generated mistakes and how I corrected them
 
 ## Screenshot
 
-A screenshot of the completed website will be added here.
+![LockIn Pomodoro Timer](screenshots/lockin.png)
