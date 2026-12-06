@@ -34,9 +34,11 @@ LockIn uses the Pomodoro technique to divide studying into focused work sessions
 
 ## AI Development Process
 
-I built this project using GitHub Copilot Chat in Visual Studio Code. I tested the generated code, identified issues with saved-data validation and timer accuracy, and used follow-up prompts to fix them.
+I built this project using GitHub Copilot Chat in Visual Studio Code, with ChatGPT guiding me through the development process. Copilot helped generate and modify the code, while ChatGPT helped me plan the project, understand the code, and figure out what to test.
 
-For a detailed explanation of the AI-generated mistakes and how I corrected them, see `AI-NOTES.md`.
+During development, I identified and fixed three issues involving saved-data validation, timer accuracy when pausing and resuming, and the timer not resetting properly after a break.
+
+For a detailed explanation of these AI-generated mistakes and how I corrected them, see [AI-NOTES.md](AI-NOTES.md).
 
 ## Screenshot
 
