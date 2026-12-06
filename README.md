@@ -2,6 +2,8 @@
 
 LockIn is a simple Pomodoro timer website designed to help students stay focused, take regular breaks, and track their study progress.
 
+**Live Website:** https://manaladil.github.io/lockin-pomodoro-timer/
+
 ## Features
 
 - 25-minute focus sessions and 5-minute breaks
