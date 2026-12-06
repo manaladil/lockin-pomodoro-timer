@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2ff" />
+    <title>LockIn | Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="page-header">
+        <a class="brand" href="#" aria-label="lock-in. home">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg>
+          <span>lock-in.</span>
+        </a>
+        <p class="tagline">A little focus goes a long way.</p>
+      </header>
+
+      <section class="timer-card" aria-labelledby="timer-heading">
+        <p class="eyebrow">YOUR STUDY SESSION</p>
+        <h1 id="timer-heading">time to lock in.</h1>
+        <p class="subtitle">One step at a time. You've got this.</p>
+
+        <div class="mode-switch" role="group" aria-label="Choose timer mode">
+          <button class="mode-button active" id="focus-mode" type="button" aria-pressed="true">
+            Focus <span>25 min</span>
+          </button>
+          <button class="mode-button" id="break-mode" type="button" aria-pressed="false">
+            Break <span>5 min</span>
+          </button>
+        </div>
+
+        <div class="timer-display" id="timer-display" role="timer" aria-label="25 minutes 0 seconds">
+          25:00
+        </div>
+        <p class="timer-status" id="timer-status" aria-live="polite">Ready when you are</p>
+
+        <div class="timer-controls">
+          <button class="button button-primary" id="start-button" type="button">Start</button>
+          <button class="button button-secondary" id="pause-button" type="button" disabled>Pause</button>
+          <button class="button button-reset" id="reset-button" type="button">Reset</button>
+        </div>
+      </section>
+
+      <section class="session-count" aria-label="Study progress">
+        <div class="progress-stats">
+          <div class="progress-stat">
+            <svg class="count-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="m8 12.2 2.5 2.5 5.5-5.5" />
+            </svg>
+            <strong id="daily-session-count">0</strong>
+            <span>sessions today</span>
+          </div>
+          <div class="progress-stat">
+            <svg class="count-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5h16M6 18v-6h3v6M10.5 18V6h3v12M15 18v-9h3v9" />
+            </svg>
+            <strong id="total-session-count">0</strong>
+            <span>total sessions</span>
+          </div>
+        </div>
+        <button class="button button-reset clear-progress-button" id="clear-progress-button" type="button">
+          Clear saved progress
+        </button>
+      </section>
+
+      <footer>Focus on what you can do right now.</footer>
+    </main>
+  </body>
+</html>
